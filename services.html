@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Renewable Energy & Climate Change Awareness</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/x-icon" href="assets/img/RF-Logo.png">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Marcellus:wght@400&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+ 
+</head>
+
+<body class="services-page">
+
+  <header id="header" class="header d-flex align-items-center position-relative">
+  <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+    <!-- Logo -->
+    <a href="index.html" class="logo d-flex align-items-center">
+      <img src="assets/img/RF-Logo.png" alt="Renewable Future" class="site-logo">
+      <h1 class="ms-2 text-white fw-bold mb-0">Renewable Future</h1>
+    </a>
+
+    <!-- Navigation Menu -->
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html" class="active">Our Services</a></li>
+      </ul>
+      <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+    </nav>
+
+  </div>
+</header>
+
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title dark-background" data-aos="fade" style="background-image: url(assets/img/ws.webp);">
+      <div class="container position-relative">
+        <h1>Services</h1>
+        <p></p>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Services</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Services Section -->
+    <!-- ======= Renewable Energy Solutions Section ======= -->
+<section id="services" class="services section light-background" style="background-color: rgb(237, 252, 240);""">
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Renewable Energy Solutions</h2>
+    <p>Explore how each renewable energy source helps reduce carbon emissions and supports a sustainable future.</p>
+  </div>
+
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Solar Energy -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-item text-center p-4 rounded shadow-sm">
+          <img src="assets/img/SE.png" class="img-fluid rounded mb-3" alt="Solar Energy">
+          <h3 class="service-heading">Solar Energy Systems</h3>
+          <p>Solar panels convert sunlight into electricity, reducing dependence on fossil fuels and cutting greenhouse gas emissions.</p>
+
+          <!-- Solar Carbon Tracker -->
+          <div class="carbon-tracker bg-light p-3 rounded">
+            <h5>☀️ Solar Carbon Tracker</h5>
+            <p class="small">Estimate your CO₂ savings by using solar energy instead of coal-based power.</p>
+            <input type="number" id="solar-input" class="form-control mb-2" placeholder="Enter kWh per day">
+            <button class="btn btn-success w-100" onclick="calcSolar()">Calculate</button>
+            <p id="solar-result" class="mt-2 fw-bold text-success"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wind Energy -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="service-item text-center p-4 rounded shadow-sm">
+          <img src="assets/img/WTS.png" class="img-fluid rounded mb-3" alt="Wind Energy">
+          <h3 class="service-heading">Wind Turbine Solutions</h3>
+          <p>Wind turbines capture energy from the wind to generate clean electricity with zero emissions during operation.</p>
+
+          <!-- Wind Carbon Tracker -->
+          <div class="carbon-tracker bg-light p-3 rounded">
+            <h5>💨 Wind Carbon Tracker</h5>
+            <p class="small">Find out how much CO₂ you can save by switching to wind power.</p>
+            <input type="number" id="wind-input" class="form-control mb-2" placeholder="Enter kWh per day">
+            <button class="btn btn-success w-100" onclick="calcWind()">Calculate</button>
+            <p id="wind-result" class="mt-2 fw-bold text-success"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hydroelectric Energy -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="service-item text-center p-4 rounded shadow-sm">
+          <img src="assets/img/HE.png" class="img-fluid rounded mb-3" alt="Hydroelectric Power">
+          <h3 class="service-heading">Hydroelectric Power</h3>
+          <p>Hydroelectric systems use flowing water to generate electricity, producing clean, renewable power every day.</p>
+
+          <!-- Hydro Carbon Tracker -->
+          <div class="carbon-tracker bg-light p-3 rounded">
+            <h5>💧 Hydro Carbon Tracker</h5>
+            <p class="small">Estimate your daily CO₂ savings using hydroelectric energy.</p>
+            <input type="number" id="hydro-input" class="form-control mb-2" placeholder="Enter kWh per day">
+            <button class="btn btn-success w-100" onclick="calcHydro()">Calculate</button>
+            <p id="hydro-result" class="mt-2 fw-bold text-success"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Geothermal Energy -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+        <div class="service-item text-center p-4 rounded shadow-sm">
+          <img src="assets/img/GT.png" class="img-fluid rounded mb-3" alt="Geothermal Energy">
+          <h3 class="service-heading">Geothermal Energy</h3>
+          <p>Geothermal systems harness heat from the Earth’s core, providing a stable and sustainable source of power.</p>
+
+          <!-- Geothermal Carbon Tracker -->
+          <div class="carbon-tracker bg-light p-3 rounded">
+            <h5>🔥 Geothermal Carbon Tracker</h5>
+            <p class="small">Check your estimated CO₂ reduction using geothermal energy.</p>
+            <input type="number" id="geo-input" class="form-control mb-2" placeholder="Enter kWh per day">
+            <button class="btn btn-success w-100" onclick="calcGeo()">Calculate</button>
+            <p id="geo-result" class="mt-2 fw-bold text-success"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Biomass Energy -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+        <div class="service-item text-center p-4 rounded shadow-sm">
+          <img src="assets/img/biomass.png" class="img-fluid rounded mb-3" alt="Biomass Energy">
+          <h3 class="service-heading">Biomass & Recycling Energy</h3>
+          <p>Biomass converts organic materials into energy, promoting sustainable waste management and cleaner environments.</p>
+
+          <!-- Biomass Carbon Tracker -->
+          <div class="carbon-tracker bg-light p-3 rounded">
+            <h5>🌿 Biomass Carbon Tracker</h5>
+            <p class="small">Estimate CO₂ savings from biomass energy generation.</p>
+            <input type="number" id="bio-input" class="form-control mb-2" placeholder="Enter kWh per day">
+            <button class="btn btn-success w-100" onclick="calcBio()">Calculate</button>
+            <p id="bio-result" class="mt-2 fw-bold text-success"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Climate Awareness -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+        <div class="service-item text-center p-4 rounded shadow-sm">
+          <img src="assets/img/climate-action.png" class="img-fluid rounded mb-3" alt="Climate Action">
+          <h3 class="service-heading">Climate Action Awareness</h3>
+          <p>Raising awareness about climate change encourages responsible actions and supports global sustainability efforts.</p>
+
+          <!-- Climate Awareness Tracker -->
+          <div class="carbon-tracker bg-light p-3 rounded">
+            <h5>🌎 Awareness Tracker</h5>
+            <p class="small">Simulate the carbon footprint you can reduce by practicing green habits daily.</p>
+            <input type="number" id="climate-input" class="form-control mb-2" placeholder="Enter eco-actions per day">
+            <button class="btn btn-success w-100" onclick="calcClimate()">Calculate</button>
+            <p id="climate-result" class="mt-2 fw-bold text-success"></p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+      <!-- ======= Carbon Footprint Calculator ======= -->
+<section id="carbon-calculator" class="section calculator-background">
+  <div class="container" data-aos="fade-up">
+    <div class="section-title">
+      <h2>Carbon Footprint Calculator</h2>
+      <p>Estimate your daily CO₂ emissions and learn how to reduce them.</p>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-6">
+        <div class="card p-4 shadow">
+          <form id="carbonForm">
+            <div class="mb-3">
+              <label for="km" class="form-label">🚗 Kilometers traveled per day:</label>
+              <input type="number" class="form-control" id="km" placeholder="e.g. 15" required>
+            </div>
+            <div class="mb-3">
+              <label for="electricity" class="form-label">💡 kWh electricity used per day:</label>
+              <input type="number" class="form-control" id="electricity" placeholder="e.g. 10" required>
+            </div>
+            <div class="mb-3">
+              <label for="meat" class="form-label">🍖 Meat meals per week:</label>
+              <input type="number" class="form-control" id="meat" placeholder="e.g. 5" required>
+            </div>
+            <button type="submit" class="btn btn-success w-100 mt-2">Calculate</button>
+          </form>
+
+          <div id="result" class="mt-4 text-center fw-bold text-success" style="display: none;">
+            <!-- Result appears here -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Live Renewable Energy Usage Map ======= -->
+<section id="energy-map" class="section light-background">
+  <div class="container" data-aos="fade-up">
+    <div class="section-title">
+      <h2>Interactive Global Renewable Energy Map</h2>
+      <p>Explore live resources of solar, wind, hydro & geothermal around the world.</p>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-10 text-center">
+        <div class="map-container" style="border: 2px solid #27ae60; border-radius:12px; overflow:hidden;">
+          <iframe src="https://globalatlas.irena.org/" width="100%" height="500" style="border:0;" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    </section><!-- /Services Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+  <div class="content">
+    <div class="container">
+      <div class="row">
+        <!-- Image Column -->
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <img src="assets/img/SD.jpg" alt="Renewable Energy" class="img-fluid img-overlap" data-aos="zoom-out">
+        </div>
+
+        <!-- Text Column -->
+        <div class="col-lg-5 ml-auto" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="content-subtitle">OUR MISSIONS</h3>
+          <h2 class="content-title mb-4">
+            Promoting a <strong>sustainable future</strong> with renewable energy
+          </h2>
+          <p>
+            We are committed to reducing carbon emissions, promoting renewable energy, 
+            and raising awareness about climate change to protect our planet for future generations.
+          </p>
+
+          <div class="row my-5">
+            <div class="col-lg-12 d-flex align-items-start mb-4">
+              <i class="bi bi-sun me-4 display-6"></i>
+              <div>
+                <h4 class="m-0 h5">Promote Renewable Energy</h4>
+                <p>Encouraging the use of solar, wind, and other clean energy sources.</p>
+              </div>
+            </div>
+            <div class="col-lg-12 d-flex align-items-start mb-4">
+              <i class="bi bi-lightbulb me-4 display-6"></i>
+              <div>
+                <h4 class="m-0 h5">Raise Climate Awareness</h4>
+                <p>Educating communities about climate change and sustainable practices.</p>
+              </div>
+            </div>
+            <div class="col-lg-12 d-flex align-items-start">
+              <i class="bi bi-globe me-4 display-6"></i>
+              <div>
+                <h4 class="m-0 h5">Support Carbon Neutrality</h4>
+                <p>Backing initiatives and policies for a greener, carbon-free future.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /About Section -->
+  </main>
+
+  <footer id="footer" class="footer bg-dark text-light py-5">
+  <div class="container text-center">
+
+    <!-- Navigation Links -->
+   <div class="mb-4 footer-nav">
+      <a href="index.html" class="mx-2">Home</a> |
+      <a href="about.html" class="mx-2">About Us</a> |
+      <a href="services.html" class="mx-2">Our Services</a>
+    </div>
+
+    <!-- Social Links -->
+    <div class="social-links mb-4">
+      <a href="https://www.facebook.com/share/16XaeYX18Q/" target="_blank" class="mx-2 text-light fs-4">
+        <i class="bi bi-facebook"></i>
+      </a>
+      <a href="https://x.com/ado1024imokenp?t=DMU0AW2Kbk9CmaS0NY5I6g&s=07" target="_blank" class="mx-2 text-light fs-4">
+        <i class="bi bi-twitter-x"></i>
+      </a>
+      <a href="https://www.instagram.com/hololivepage?igsh=MXVlOGhxYXl6eTIzZQ==" target="_blank" class="mx-2 text-light fs-4">
+        <i class="bi bi-instagram"></i>
+      </a>
+    </div>
+
+    <!-- Copyright -->
+    <div class="copyright text-center">
+      <div class="container d-flex flex-column flex-lg-row justify-content-center justify-content-lg-between align-items-center">
+
+        <div class="d-flex flex-column align-items-center align-items-lg-start">
+          <div>
+            © Copyright <strong><span>MyWebsite</span></strong>. All Rights Reserved
+          </div>
+          <div class="credits">
+            <!-- All the links in the footer should remain intact. -->
+            <!-- You can delete the links only if you purchased the pro version. -->
+            <!-- Licensing information: https://bootstrapmade.com/license/ -->
+            <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/herobiz-bootstrap-business-template/ -->
+            Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+          </div>
+        </div>
+  </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+
+  <!-- ======= Carbon Calculator Script ======= -->
+<script>
+  document.getElementById("carbonForm").addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    // Get input values
+    const km = parseFloat(document.getElementById("km").value);
+    const electricity = parseFloat(document.getElementById("electricity").value);
+    const meat = parseFloat(document.getElementById("meat").value);
+
+    // Simple carbon estimate formula 
+    const kmCO2 = km * 0.12;           // 0.12 kg CO2 per km (average car)
+    const electricityCO2 = electricity * 0.43; // 0.43 kg CO2 per kWh
+    const meatCO2 = meat * 7;          // 7 kg CO2 per meal
+    const totalCO2 = (kmCO2 + electricityCO2 + meatCO2).toFixed(2);
+
+    // Show result
+    const result = document.getElementById("result");
+    result.innerHTML = `🌍 Your estimated daily CO₂ footprint: <span style="color:#116530;">${totalCO2} kg</span>`;
+    result.style.display = "block";
+  });
+</script>
+
+<!-- ======= Trackers Script ======= -->
+<script>
+  function calcSolar() {
+    let val = parseFloat(document.getElementById("solar-input").value);
+    if (isNaN(val) || val <= 0) return document.getElementById("solar-result").innerText = "Enter valid number.";
+    let saved = val * 0.7;
+    document.getElementById("solar-result").innerText = `You save about ${saved.toFixed(2)} kg CO₂/day.`;
+  }
+
+  function calcWind() {
+    let val = parseFloat(document.getElementById("wind-input").value);
+    if (isNaN(val) || val <= 0) return document.getElementById("wind-result").innerText = "Enter valid number.";
+    let saved = val * 0.9;
+    document.getElementById("wind-result").innerText = `You save about ${saved.toFixed(2)} kg CO₂/day.`;
+  }
+
+  function calcHydro() {
+    let val = parseFloat(document.getElementById("hydro-input").value);
+    if (isNaN(val) || val <= 0) return document.getElementById("hydro-result").innerText = "Enter valid number.";
+    let saved = val * 0.6;
+    document.getElementById("hydro-result").innerText = `You save about ${saved.toFixed(2)} kg CO₂/day.`;
+  }
+
+  function calcGeo() {
+    let val = parseFloat(document.getElementById("geo-input").value);
+    if (isNaN(val) || val <= 0) return document.getElementById("geo-result").innerText = "Enter valid number.";
+    let saved = val * 0.8;
+    document.getElementById("geo-result").innerText = `You save about ${saved.toFixed(2)} kg CO₂/day.`;
+  }
+
+  function calcBio() {
+    let val = parseFloat(document.getElementById("bio-input").value);
+    if (isNaN(val) || val <= 0) return document.getElementById("bio-result").innerText = "Enter valid number.";
+    let saved = val * 0.5;
+    document.getElementById("bio-result").innerText = `You save about ${saved.toFixed(2)} kg CO₂/day.`;
+  }
+
+  function calcClimate() {
+    let val = parseFloat(document.getElementById("climate-input").value);
+    if (isNaN(val) || val <= 0) return document.getElementById("climate-result").innerText = "Enter valid number.";
+    let saved = val * 0.3;
+    document.getElementById("climate-result").innerText = `Great! You reduce about ${saved.toFixed(2)} kg CO₂ daily.`;
+  }
+</script>
+
+</body>
+
+</html>
